@@ -1,0 +1,25 @@
+[Unit]
+Description=Lava payments backend
+After=network.target
+
+[Service]
+Type=simple
+User=lava
+Group=lava
+WorkingDirectory=/srv/lava/server
+EnvironmentFile=/etc/lava/payments.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node /srv/lava/server/payments.mjs
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/lava
+ReadOnlyPaths=/srv/lava/private /srv/lava/server
+UMask=0077
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

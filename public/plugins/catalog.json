@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "lava-graph",
+      "name": "Граф",
+      "version": "1.7.2",
+      "description": "Живой анимированный граф заметок: только реальные связи по [[ссылкам]], 5 тем, масштаб щипком/колесом, перетаскивание холста.",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-graph.zip",
+      "screenshot": "./plugins/previews/lava-graph.webp",
+      "sha256": "78b231b85ab24f1bece94f6f1794d970c17b3856fa8e045f5f07e5a82aca6ffb",
+      "size": 12817
+    },
+    {
+      "id": "lava-shift",
+      "name": "График смен",
+      "version": "1.0.1",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-shift.zip",
+      "screenshot": "./plugins/previews/lava-shift.webp",
+      "description": "Бесплатный трекер смен на основе Varka 2.3.0: календарь, день/ночь, доплаты, итоги и журнал. Данные хранятся в Lava.",
+      "sha256": "9861d8f9389f0203adeef85460f8cd641c245b74752bda4a69962dd98cba824e",
+      "size": 16251
+    },
+    {
+      "id": "lava-reader",
+      "name": "Читалка",
+      "version": "1.0.2",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-reader.zip",
+      "screenshot": "./plugins/previews/lava-reader.webp",
+      "description": "Читает заметки Lava как книгу: главы, шрифт, тема, яркость, содержание и прогресс чтения.",
+      "sha256": "c008b7f0c45d6a49358e777e6ba9cc0a72d1a19f98f92af51dbc545c19e7571b",
+      "size": 9154
+    },
+    {
+      "id": "lava-vibe",
+      "name": "Сделай вайбово",
+      "version": "1.0.3",
+      "description": "Офлайн-карточка настроения из активной заметки: 4 настроения, 1–2 строки цитаты. Без ИИ, сети и без изменения заметок.",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-vibe.zip",
+      "screenshot": "./plugins/previews/lava-vibe.webp",
+      "sha256": "79f26b605d30c765ab9a3993f1ee6e18adb767d3e72686f1f1d6ff2acf860288",
+      "size": 4742
+    },
+    {
+      "id": "lava-iconize",
+      "name": "Иконайз",
+      "version": "2.1.0",
+      "description": "Монохромные иконки Lucide и Icon Brew для заметок и папок: поиск по иконкам, свойство icon: во frontmatter, без цветных обложек.",
+      "pricing": "free",
+      "available": true,
+      "zip": "./plugins/lava-iconize.zip",
+      "screenshot": "./plugins/previews/lava-iconize.webp",
+      "sha256": "51b7494a447673463c547498cad17b3bf4f7a02e09f876eccf4df99902a195a9",
+      "size": 70705
+    },
+    {
+      "id": "video-player",
+      "name": "Видео",
+      "version": "1.0.0",
+      "description": "Видеоплеер: один плеер на все видео заметки, свайпы вверх/вниз, звук и только кнопка play/pause в центре.",
+      "pricing": "paid",
+      "available": false,
+      "zip": "",
+      "screenshot": "./plugins/previews/video-player.webp"
+    }
+  ]
+}

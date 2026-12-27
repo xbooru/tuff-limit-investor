@@ -1,0 +1,103 @@
+/* Lava — design tokens (clean-room, Obsidian Mobile dark UI patterns).
+   Generated from replica/design/tokens.json; contrast gate: 18 pairs, 0 fail AA. */
+:root {
+  color-scheme: dark;
+
+  /* Colour roles */
+  --color-bg: #262626;
+  --color-surface: #2a2a2a;
+  --color-surface-drawer: #212121;
+  --color-surface-raised: #373737;
+  --color-overlay: #171717;
+  --color-border: #3a3a3a;
+  --color-border-input: #7a7a7a;
+  --color-text: #d1d1d1;
+  --color-text-muted: #a3a3a3;
+  --color-text-faint: #8b8b8b;
+  --color-accent: #7992a0;
+  --color-on-accent: #111418;
+  --color-danger: #ff8a96;
+  --color-success: #8fd3a6;
+  --color-warning: #e5b567;
+  --color-scrim: #000;
+  --color-on-danger: #2b0b0f;
+  --color-page-bg: #141414;
+  --color-input-bg: #1f1f1f;
+  --color-border-strong: #4b4b4b;
+  --color-tag-text: #b9a8d8;
+  --color-accent-dim: #4f6674;
+  --color-selection: rgba(121, 146, 160, 0.28);
+  --color-selection-strong: rgba(121, 146, 160, 0.32);
+
+  /* Shell roles */
+  --color-surface-subtle: #2f2f2f;
+  --color-row-active: #2e2e2e;
+  --color-nav-bg: rgba(55, 55, 55, 0.94);
+  --color-control-active: #404040;
+  --color-fab: #465b68;
+  --color-fab-active: #556c7a;
+  --color-fab-open: #4e6370;
+  --color-fab-text: #e2edf3;
+  --color-chip-bg: #3a3f43;
+  --color-chip-text: #b6bec2;
+  --color-chip-icon: #aab2b6;
+  --color-chip-active: #424a4f;
+  --color-mode-active: #78929f;
+  --color-mode-active-text: #e7eef1;
+  --color-plus: #53646c;
+
+  /* Type */
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text-xs: 12px;   --leading-xs: 16px;   --weight-xs: 500;
+  --text-sm: 14px;   --leading-sm: 20px;   --weight-sm: 400;
+  --text-base: 16px; --leading-base: 24px; --weight-base: 400;
+  --text-md: 18px;   --leading-md: 26px;   --weight-md: 500;
+  --text-lg: 20px;   --leading-lg: 28px;   --weight-lg: 600;
+  --text-xl: 24px;   --leading-xl: 30px;   --weight-xl: 600;
+  --text-display: 28px; --leading-display: 34px; --weight-display: 600;
+
+  /* Spacing — 4px base */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-sheet: 28px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-pop: 0 10px 30px rgba(0, 0, 0, .45);
+  --shadow-sheet: 0 -10px 30px rgba(0, 0, 0, .35);
+
+  /* Motion */
+  --motion-fast: 120ms;
+  --motion-base: 200ms;
+  --motion-slow: 300ms;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+
+  /* Layout */
+  --layout-viewport-max: 430px;
+  --layout-app-bar-h: 56px;
+  --layout-bottom-nav-h: 64px;
+  --layout-drawer-w: 85vw;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+    --motion-slow: 0ms;
+  }
+}

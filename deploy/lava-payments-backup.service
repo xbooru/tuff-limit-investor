@@ -1,0 +1,17 @@
+[Unit]
+Description=Back up Lava payments SQLite database
+After=lava-payments.service
+
+[Service]
+Type=oneshot
+User=lava
+Group=lava
+Environment=PAYMENTS_DB_PATH=/var/lib/lava/payments.sqlite3
+Environment=BACKUP_DIR=/var/backups/lava
+ExecStart=/srv/lava/deploy/lava-payments-backup.sh
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyPaths=/var/lib/lava /srv/lava/deploy
+ReadWritePaths=/var/backups/lava
