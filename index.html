@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151412">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>Tuff — живое демо</title>
 <style>
 :root{--bg:#151412;--ink:#f2eee9;--muted:#aaa39a;--sand:#d9b991;--line:#38332e}
@@ -46,6 +50,7 @@ const v=document.getElementById('v');
 document.getElementById('play').onclick=()=>{const b=document.getElementById('play'); if(v.paused){v.play();b.textContent='Пауза'}else{v.pause();b.textContent='Смотреть'}};
 document.getElementById('restart').onclick=()=>{v.currentTime=0;v.play();document.getElementById('play').textContent='Пауза'};
 document.getElementById('full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen?.()};
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
 </script>
 </body>
 </html>
