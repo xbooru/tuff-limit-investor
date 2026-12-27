@@ -1,4 +1,4 @@
-﻿const CACHE = 'tuff-investor-v1';
+const CACHE = 'tuff-investor-v2';
 const CORE = ['./', './index.html', './investor-deck.html', './manifest.webmanifest', './demo/tuff-phone-demo-20.mp4', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', (event) => {
   self.skipWaiting();
