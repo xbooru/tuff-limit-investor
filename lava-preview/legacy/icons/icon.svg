@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Lava">
+  <rect width="512" height="512" rx="112" fill="#262626"/>
+  <rect x="128" y="104" width="256" height="304" rx="40" fill="#d1d1d1"/>
+  <path d="M318 104h66v106l-33-24-33 24z" fill="#7992a0"/>
+  <rect x="176" y="236" width="148" height="18" rx="9" fill="#262626"/>
+  <rect x="176" y="290" width="160" height="18" rx="9" fill="#262626"/>
+  <rect x="176" y="344" width="108" height="18" rx="9" fill="#262626"/>
+</svg>
